@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment & secrets (keep out of source control)
+.env
+.env.*
+.envrc
+.python-version
+
+# Logs and runtime artifacts
+*.log
+logs/
+*.pid
+
+# Caches and temporary files
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+*.tmp
+*.temp
+
+# Jupyter and data artifacts
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.ipynb
+data/
+datasets/
+outputs/
+checkpoints/
+models/
+
+# Node/JS (if present later)
+node_modules/
+
+# OS-specific
+Thumbs.db
+.DS_Store
